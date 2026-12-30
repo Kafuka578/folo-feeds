@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Folo Custom Feeds (小黑盒 / 阿苇岛 / X岛)</title>
+  </head>
+  <body>
+    <outline text="社区聚合" title="社区聚合">
+      <outline type="rss" text="小黑盒 · 社区首页" title="小黑盒 · 社区首页" xmlUrl="https://kafuka578.github.io/folo-feeds/xiaoheihe-bbs.xml" htmlUrl="https://www.xiaoheihe.cn/app/bbs/home" />
+      <outline type="rss" text="小黑盒 · 游戏新闻" title="小黑盒 · 游戏新闻" xmlUrl="rsshub://xiaoheihe/news" htmlUrl="https://www.xiaoheihe.cn/app/bbs/home" />
+      <outline type="rss" text="阿苇岛 · 时间线" title="阿苇岛 · 时间线" xmlUrl="https://kafuka578.github.io/folo-feeds/aweidao-timeline.xml" htmlUrl="https://aweidao1.com/f/%E6%97%B6%E9%97%B4%E7%BA%BF" />
+      <outline type="rss" text="X岛揭示板 · 综合线" title="X岛揭示板 · 综合线" xmlUrl="https://kafuka578.github.io/folo-feeds/nmbxd-timeline.xml" htmlUrl="https://www.nmbxd1.com/Forum/timeline/id/1" />
+    </outline>
+  </body>
+</opml>
